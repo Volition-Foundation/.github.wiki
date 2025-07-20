@@ -39,6 +39,5 @@ Volition aims to transform fitness with AI-driven, personalized coaching that ad
 ---
 
 <div align="center">
-**Built with ❤️ by the Volition Tech Core Team**  
-_Last updated: July 20, 2025_
+Built with ❤️ by the Volition Tech Core Team  Last updated: July 20, 2025
 </div>
