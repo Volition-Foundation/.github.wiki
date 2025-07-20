@@ -2,7 +2,7 @@
 
 <div align="center" style="margin-top: 2rem; font-size: 0.9rem; color: #6b7280;">
 
-<p>© 2024–2025 <strong>Volition Foundation</strong>❤️ In God we trust.</p>
+<p>© 2024–2025 <strong>Volition Foundation</strong> ❤️ In God we trust.</p>
 
 <p>
   <a href="https://github.com/Volition-Foundation" target="_blank" rel="noopener noreferrer" style="text-decoration:none; margin: 0 1rem;">
