@@ -18,9 +18,9 @@
 
 <div align="center">
 
-| ![ComedyRel](https://github.com/ComedyRel.png?size=48) | ![PolyOxy](https://github.com/PolyOxy.png?size=48) |
+| ![Comedyrel](https://github.com/Comedyrel.png?size=48) | ![Polyoxy](https://github.com/Polyoxy.png?size=48) |
 |:------------------------------------------------------:|:-------------------------------------------------:|
-| [ComedyRel](https://github.com/ComedyRel)              | [PolyOxy](https://github.com/PolyOxy)             |
+| [Comedyrel](https://github.com/Comedyrel)              | [Polyoxy](https://github.com/Polyoxy)             |
 
 *Guiding the vision and code with passion and a bit of humor.*
 
