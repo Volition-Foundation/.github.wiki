@@ -55,5 +55,5 @@ _Cross-platform wellness companion_
 ---
 
 <div align="center">
-**More projects coming soon — stay tuned!**
+More projects coming soon — stay tuned!
 </div>
